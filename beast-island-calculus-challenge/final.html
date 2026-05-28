@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="dark">
+    <title>Final Escape: Leave Beast Island</title>
+    <style>html,body{background:#0b0f14;color:#f4f7fb}</style>
+    <link rel="stylesheet" href="site.css">
+  </head>
+  <body class="final-page">
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <nav class="nav-shell" aria-label="Main navigation">
+        <a class="brand-mark" href="index.html" aria-label="Beast Island home">
+          <span class="brand-icon"></span>
+          <span>Beast Island</span>
+        </a>
+        <div class="nav-links">
+          <a href="index.html">Home</a>
+          <a href="jungle.html">Jungle Sector</a>
+          <a href="volcano.html">Volcano Sector</a>
+          <a href="beach.html">Beach Sector</a>
+          <a aria-current="page" href="final.html">Final Escape</a>
+        </div>
+      </nav>
+    </header>
+
+    <main id="main" class="final-main">
+      <section class="section final-escape" aria-labelledby="final-title">
+        <div class="final-grid">
+          <div class="final-copy">
+            <p class="eyebrow">Final Escape</p>
+            <h1 id="final-title">Final Escape: Leave Beast Island</h1>
+            <p>Contestants, you have made it through the Jungle, survived the Volcano, and reached the final boat at the edge of Beast Island. The waves are crashing against the shore, the engine is waiting, and the last barrier between you and victory is the final escape code. Take the code pieces you earned from each sector, combine them in the correct order, and enter the full code below. If your code is correct, the boat unlocks, your team escapes Beast Island, and the island is yours.</p>
+            <ul class="completion-list" aria-label="Sectors completed">
+              <li><span></span>Jungle Sector completed</li>
+              <li><span></span>Volcano Sector completed</li>
+              <li><span></span>Beach Sector completed</li>
+            </ul>
+            <p class="code-reminder">Combine the six code pieces in order before entering the final code.</p>
+          </div>
+
+          <form class="escape-console" data-code-form>
+            <div class="console-topline">
+              <span>Boat Lock Console</span>
+              <i aria-hidden="true"></i>
+            </div>
+            <label for="escape-code">Final escape code</label>
+            <input id="escape-code" name="escape-code" inputmode="numeric" autocomplete="off" maxlength="6" placeholder="Enter 6 digits">
+            <button class="primary-button neon-button" type="submit">Unlock the Boat</button>
+            <p class="code-status" data-code-status role="status" aria-live="polite"></p>
+            <div class="success-panel" data-success-panel hidden>
+              <h2>Escape confirmed.</h2>
+              <p>The boat unlocks, your team escapes Beast Island, and the island is yours.</p>
+            </div>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>Created by Abhinav Maganti, Adit Dasari, Veer Agarwal, Aarav Thakkar</p>
+    </footer>
+    <script src="site.js"></script>
+  </body>
+</html>

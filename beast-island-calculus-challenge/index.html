@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="dark">
+    <title>Welcome to Beast Island</title>
+    <style>html,body{background:#0b0f14;color:#f4f7fb}</style>
+    <link rel="stylesheet" href="site.css">
+  </head>
+  <body class="home-page">
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <nav class="nav-shell" aria-label="Main navigation">
+        <a class="brand-mark" href="index.html" aria-label="Beast Island home">
+          <span class="brand-icon"></span>
+          <span>Beast Island</span>
+        </a>
+        <div class="nav-links">
+          <a aria-current="page" href="index.html">Home</a>
+          <a href="jungle.html">Jungle Sector</a>
+          <a href="volcano.html">Volcano Sector</a>
+          <a href="beach.html">Beach Sector</a>
+          <a href="final.html">Final Escape</a>
+        </div>
+      </nav>
+    </header>
+
+    <section class="video-hero" aria-label="Mr Beast logo animated background">
+      <video class="hero-background" autoplay muted loop playsinline poster="assets/beast-logo.png">
+        <source src="assets/beast-spin.mp4" type="video/mp4">
+      </video>
+      <div class="hero-sticky">
+        <div class="hero-bottom-fade" aria-hidden="true"></div>
+        <div class="scroll-cue">
+          <span class="cue-line"></span>
+          <span>Scroll to unlock the island</span>
+        </div>
+      </div>
+    </section>
+
+    <main id="main">
+      <section class="section intro-section">
+        <div class="section-inner narrow">
+          <p class="eyebrow">Welcome to Beast Island</p>
+          <h1 class="text-animate" data-text-animate>You have been selected for the ultimate calculus escape challenge.</h1>
+        </div>
+      </section>
+
+      <section class="section color-panel-section" aria-labelledby="story-title">
+        <div class="color-panels">
+          <div class="color-panel-copy">
+            <p class="eyebrow">Island Briefing</p>
+            <h2 id="story-title">Contestants, your first challenge starts now.</h2>
+            <p>Contestants, you have just arrived on Beast Island. This is not any ordinary challenge. The island is locked down, and the only way to move forward is by solving calculus escape rooms. Work through each form to advance to the next sector of the island. The victors will win the island itself. Scroll down to see more instructions.</p>
+            <div class="briefing-tags" aria-label="Challenge subjects">
+              <span>Limits</span>
+              <span>Derivatives</span>
+              <span>Integrals</span>
+              <span>Applications</span>
+            </div>
+          </div>
+          <div class="panel-visual" aria-hidden="true">
+            <span class="panel panel-a"></span>
+            <span class="panel panel-b"></span>
+            <span class="panel panel-c"></span>
+            <span class="panel panel-d"></span>
+          </div>
+        </div>
+      </section>
+
+      <section class="section how-section" aria-labelledby="how-title">
+        <div class="section-inner">
+          <div class="section-heading-row">
+            <div>
+              <p class="eyebrow">How It Works</p>
+              <h2 id="how-title">Five rules before the gates open.</h2>
+            </div>
+          </div>
+
+          <div class="card-swipe" data-card-swipe aria-live="polite">
+            <article class="swipe-card">
+              <span class="card-number">01</span>
+              <div class="card-icon order-icon" aria-hidden="true"></div>
+              <h3>Follow the Order</h3>
+              <p>Complete the sectors in sequence. Start with the Jungle, then move to the Volcano, then finish at the Beach. Each section must be cleared before moving on.</p>
+            </article>
+            <article class="swipe-card">
+              <span class="card-number">02</span>
+              <div class="card-icon room-icon" aria-hidden="true"></div>
+              <h3>Solve the Rooms</h3>
+              <p>Each room contains AP Calculus AB problems. Read carefully, show your thinking on paper, and enter only the final answer into the google form.</p>
+            </article>
+            <article class="swipe-card">
+              <span class="card-number">03</span>
+              <div class="card-icon format-icon" aria-hidden="true"></div>
+              <h3>Use the Right Format</h3>
+              <p>Enter answers exactly as requested. Round decimals to three places when needed, use lowercase for function answers, and avoid extra spaces.</p>
+            </article>
+            <article class="swipe-card">
+              <span class="card-number">04</span>
+              <div class="card-icon code-icon" aria-hidden="true"></div>
+              <h3>Collect the Code</h3>
+              <p>Each sector form reveals two ending numbers after completion. Keep track of all six numbers because they are needed for the final escape form.</p>
+            </article>
+            <article class="swipe-card">
+              <span class="card-number">05</span>
+              <div class="card-icon submit-icon" aria-hidden="true"></div>
+              <h3>Submit the Final Code</h3>
+              <p>After all three sectors are complete, combine the six numbers in order. Enter the full code into the final form to finish the challenge.</p>
+            </article>
+          </div>
+
+          <div class="swipe-footer" aria-label="Card controls">
+            <button class="icon-button" type="button" data-swipe-prev aria-label="Previous card">
+              <span aria-hidden="true">&#8249;</span>
+            </button>
+            <div class="swipe-dots" data-swipe-dots></div>
+            <button class="icon-button" type="button" data-swipe-next aria-label="Next card">
+              <span aria-hidden="true">&#8250;</span>
+            </button>
+          </div>
+          <div class="center-action">
+            <a class="primary-button deep-blue" href="jungle.html">Get Started</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>Created by Abhinav Maganti, Adit Dasari, Veer Agarwal, Aarav Thakkar</p>
+    </footer>
+
+    <script src="site.js"></script>
+  </body>
+</html>
